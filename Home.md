@@ -11,6 +11,8 @@ Para transformar los datos en información y la información en conocimiento, se
 
 Las herramientas físicas y digitales empleadas para dar nuestro enfoque de solución ante la problemática fueron: Arduino, python, MIT app Inventor y QT designer para el apartado digital / virtual, y protoboard, leds y resitencias para la simulación física de nuestro sistema / app.
 
+<img width="887" alt="image" src="https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/105245957/89d098de-d2c5-42eb-8786-3b5174c3fc34">
+
 
 ## Explicación de la solución.
 
