@@ -37,13 +37,14 @@ Lo que se ha hecho en esta parte del proyecto, es que cuando es corrido el códi
 ### App de escritorio
 Lo que se utilizó para la app en lap.
 
-
 ### App móvil
 
-Dada la limitante del tiempo contrastante con la practicidad del desarrollo en el entorno, se optó por emplear MIT App Inventor en conjunto de Firebase para desarrollar y entregar un prototipo funcional con los elementos solicitados 
+Dada la limitante del tiempo contrastante con la practicidad del desarrollo en el entorno, se optó por emplear MIT App Inventor en conjunto de Firebase para desarrollar y entregar un prototipo funcional con los elementos solicitados. Nuestra app consta de varias opciones en su interior partiendo de 3 secciones iniciales principales: _General Manager_, _Desktop Manager_ y _Control Remoto (ON / OFF)_.
+**_General Manager_** permite al usuario acceder al consumo de cada dispositivo vinculado al microcontrolador y Firebase, reflejándose así en la app, así mismo, permite conocer la huella de carbono de cada uno de estos dispositivos (el resultado de multiplicar un factor de emisor determinado por el tipo de energía que se consuma en el estado por el consumo de energía) y el promedio en conjunto de estos, además de tener una opción de gráfica que permite ver las lecturas con el transcurso del tiempo de este elemento.
+**_Desktop Manager_** permite al usuario conocer el consumo energético y huella de carbono generada por el dispositivo, además de tener gráficas para analizar el comportamiento de ambas variables con el pasar del tiempo.
+Finalmente, nuestra función más destacada, el **_Control Remoto (ON / OFF)_** permite al usuario, controlar los dispositivos vinculados a la misma red doméstica para encenderlos o apagarlos de manera remota.
 
-
-
+Lo anterior, nos permitió entregar el siguiente apk para dispositivo Android, al cual puede acceder y descargar dando clic al siguiente hipervínculo . Esta es la app funcional entregada para el Hack Puebla 2023.
 
 ## Conclusión.
 
