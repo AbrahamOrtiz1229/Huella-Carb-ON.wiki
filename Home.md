@@ -46,6 +46,8 @@ Finalmente, nuestra función más destacada, el **_Control Remoto (ON / OFF)_** 
 
 Lo anterior, nos permitió entregar el siguiente apk para dispositivo Android, al cual puede acceder y descargar dando clic al siguiente hipervínculo [[APK] Carb-ON FT MOBILE](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/blob/f69bfe76c59d027908b05625ffaccda5bf0308cb/carb-ON.apk). Esta es la app funcional entregada para el Hack Puebla 2023.
 
+Así mismo, adjuntamos el archivo .aia con el cual, en el entorno de MIT App Inventor, podrá contar con todos los elementos del proyecto desarrollado por nosotros, pudiendo revisar con mayor detalle no solo los elementos que conforman cada pantalla de la app, sino también los bloques que conforman su estructura que permiten ejecutar los distintos funcionamientos mencionados. Podrás acceder a este archivo dando clic aquí [[AIA] Carb-ON FT](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/blob/f69bfe76c59d027908b05625ffaccda5bf0308cb/carb_ON.aia).
+
 ## Conclusión.
 
 Algo que le gustaría recalcar al equipo, es que esto se hizo de manera muy apresurada debido al tiempo otorgado para poder resolver, por lo tanto hay que tener en cuenta que se pueden optimizar los códigos, pero el equipo espera que sea de ayuda para obtener una idea que pueda ayudar a la humanidad.
