@@ -18,7 +18,7 @@ Después de analizar la problemática el equipo llegó a la conclusión de que l
 
 Diagrama Entirad-Relacion de la base de datos:
 
-![Diagrama ER de base de datos](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/9e747087-c17f-46d3-b756-be1733b34a7b)
+![Diagrama ER de base de datos](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/1e4d7319-b173-46cc-bfea-b1d2ed8a2b33)
 
 
 ## Prototipo de la solución.
