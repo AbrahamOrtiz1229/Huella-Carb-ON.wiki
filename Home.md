@@ -32,7 +32,9 @@ Para poder poner un ejemplo real se ha usado python, lo que se ha hecho en esta 
 Lo que se utilizó para la app en lap.
 
 
-Lo que fue utilizado para la app en celular android fue
+### App móvil
+
+Dada la limitante del tiempo contrastante con la practicidad del desarrollo en el entorno, se optó por emplear MIT App Inventor en conjunto de Firebase para desarrollar y entregar un prototipo funcional con los elementos solicitados 
 
 
 
