@@ -11,12 +11,12 @@ Para transformar los datos en información y la información en conocimiento, se
 
 Las herramientas físicas y digitales empleadas para dar nuestro enfoque de solución ante la problemática fueron: Arduino, python, MIT app Inventor y QT designer para el apartado digital / virtual, y protoboard, leds y resitencias para la simulación física de nuestro sistema / app.
 
-<img width="887" alt="image" src="https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/105245957/89d098de-d2c5-42eb-8786-3b5174c3fc34">
-
 
 ## Explicación de la solución.
 
 Después de analizar la problemática el equipo llegó a la conclusión de que la única manera de calcular la huella de carbono de manera real fue teniendo un sensor para calcular la corriente en cada electrónico ya sea de una casa, de una empresa, un parque, cualquier lugar. En donde todas estas corrientes serán mandadas a un microcontrolador y el microcontrolador hará los calculos necesarios para obtener el consumo eléctrico de todos los electrónicos a una base de datos. Lo que se quieren en la base de datos son varias tablas, en la primera se tendra toda la información del administrador, en este caso de T-systems, en otra tabla se tendrá la información de la casa, empresa etcétera, y en otra se tendrán los datos de todos los electrónicos, de esta manera se conectaran de una manera específicia para que las personas puedan ver la huella de carbono de su respectiva casa o empresa solamente. Pero el administrador tendrá acceso a las huellas de carbono de todos los usuarios para que tenga el promedio y el reporte de como es la tendencia de las huellas de carbono en diferentes partes. Ahora, para que los usuarios puedan ver toda la información, tendrán que usar una aplicación ya sea en el celular, en laptop, página web, etcétera, este entorno tendrá que estar conectado a la base de datos.
+
+<img width="887" alt="image" src="https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/105245957/89d098de-d2c5-42eb-8786-3b5174c3fc34">
 
 Diagrama Entirad-Relacion de la base de datos:
 
