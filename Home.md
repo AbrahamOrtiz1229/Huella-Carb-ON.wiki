@@ -1,5 +1,10 @@
 ¡Bienvenido al wiki de Huella-Carb-ON!
 Aquí se podrán observar todos los códigos empleados para solucionar la problemática establecida por **T-Systems.**
+### Integrantes:
+* Abraham Ortiz Castro
+* Jesús Alejandro Gómez Bautista
+* Alan Iván Flores Juárez
+* Ulises Hernández Hernández
 
 ## Problemática.
 Se debe crear una solución que permita medir la huella de carbono de los dispositivos electrónicos que usamos de manera regular
@@ -46,6 +51,7 @@ _Imagen. Base de datos y sus entradas_
 
 ### App de escritorio
 Como parte del desarrollo de la propuesta se decidió crear una interfaz gráfica para escritorio que permita acceder a los datos de consumo, factor de emisión, huella de carbono, así como su promedio diario de un usuario en particular. Para esto se utilizó la herramienta de QT Designer aunado de las librerías correspondientes para su funcionamiento con la base de datos Firebase y así poder actualizar el contenido dentro de la misma.
+
 Interfaz gráfica realizada:
 ![image](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/274a8548-2a19-476f-b01a-87bec300f6f9)
 
