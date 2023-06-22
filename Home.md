@@ -20,6 +20,8 @@ Lo que se requiere en la base de datos (para la información de usuario y sus le
 ![image](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/114626804/bc12fea2-025d-47ea-a1e0-25e3790d8baf)
 _Imagen. Esquema de los elementos que convergen en la solución_
 
+
+
 ![Diagrama ER de base de datos](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/1e4d7319-b173-46cc-bfea-b1d2ed8a2b33)
 _Imagen. Diagrama Entidad-Relación de la base de datos_
 
