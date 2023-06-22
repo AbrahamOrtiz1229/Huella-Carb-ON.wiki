@@ -7,7 +7,7 @@ en nuestro día a día.
 Esperamos contar con un parámetro máximo por día que nos sirva de medida para compararlo con los consumos que mediremos, es deseable que la solución pudiera enviar la información más relevante por los medios digitales más comúnmente usados.
 Para transformar los datos en información y la información en conocimiento, sería importante tener reportes que nos ayuden a tomar decisiones y conocer tendencias.
 
-## Herramientas utililizadas.
+## Herramientas utilizadas.
 
 Las herramientas físicas y digitales empleadas para dar nuestro enfoque de solución ante la problemática fueron: Arduino, python, MIT app Inventor y QT designer para el apartado digital / virtual, y protoboard, leds y resitencias para la simulación física de nuestro sistema / app.
 
@@ -66,3 +66,4 @@ Así mismo, adjuntamos el archivo .aia con el cual, en el entorno de MIT App Inv
 ## Conclusión.
 
 Algo que le gustaría recalcar al equipo, es que esto se hizo de manera muy apresurada debido al tiempo otorgado para poder resolver, por lo tanto hay que tener en cuenta que se pueden optimizar los códigos, pero el equipo espera que sea de ayuda para obtener una idea que pueda ayudar a la humanidad.
+
