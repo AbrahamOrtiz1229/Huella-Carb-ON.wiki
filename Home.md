@@ -44,7 +44,7 @@ Dada la limitante del tiempo contrastante con la practicidad del desarrollo en e
 **_Desktop Manager_** permite al usuario conocer el consumo energético y huella de carbono generada por el dispositivo, además de tener gráficas para analizar el comportamiento de ambas variables con el pasar del tiempo.
 Finalmente, nuestra función más destacada, el **_Control Remoto (ON / OFF)_** permite al usuario, controlar los dispositivos vinculados a la misma red doméstica para encenderlos o apagarlos de manera remota.
 
-Lo anterior, nos permitió entregar el siguiente apk para dispositivo Android, al cual puede acceder y descargar dando clic al siguiente hipervínculo . Esta es la app funcional entregada para el Hack Puebla 2023.
+Lo anterior, nos permitió entregar el siguiente apk para dispositivo Android, al cual puede acceder y descargar dando clic al siguiente hipervínculo [[APK] Carb-ON FT MOBILE](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/blob/f69bfe76c59d027908b05625ffaccda5bf0308cb/carb-ON.apk). Esta es la app funcional entregada para el Hack Puebla 2023.
 
 ## Conclusión.
 
