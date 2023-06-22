@@ -36,6 +36,9 @@ Lo que se ha hecho en esta parte del proyecto, es que, cuando es ejecutado el c�
 De la misma manera, dada la información rescatada de la red, una huella de carbono "ideal" ("ideal" por el mínimo impacto que esta genera), debe de ser menor a 60 CO2eq por personas, con base a ello, una función adicional en el código, permite a partir de este dato ver el tipo de huella del usuario y determinar el tipo de usuario con existiendo tres posibles estados o usuarios: Huella de carbono baja, media o alta. Puede checar el [código utilizado en python](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/blob/main/baseDatos.py).
 
 
+![image](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/114626804/bc0d9c53-3d5b-4325-87d2-1585255a0eae)
+_Imagen. Base de datos y sus entradas_
+
 ### App de escritorio
 Lo que se utilizó para la app en lap.
 
