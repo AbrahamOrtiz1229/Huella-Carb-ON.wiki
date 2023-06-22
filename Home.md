@@ -45,7 +45,9 @@ De la misma manera, dada la información rescatada de la red, una huella de carb
 _Imagen. Base de datos y sus entradas_
 
 ### App de escritorio
-Lo que se utilizó para la app en lap.
+Como parte del desarrollo de la propuesta se decidió crear una interfaz gráfica para escritorio que permita acceder a los datos de consumo, factor de emisión, huella de carbono, así como su promedio diario de un usuario en particular. Para esto se utilizó la herramienta de QT Designer aunado de las librerías correspondientes para su funcionamiento con la base de datos Firebase y así poder actualizar el contenido dentro de la misma.
+Interfaz gráfica realizada:
+![image](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/274a8548-2a19-476f-b01a-87bec300f6f9)
 
 ### App móvil
 
