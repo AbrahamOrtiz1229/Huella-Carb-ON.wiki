@@ -1,18 +1,18 @@
 ¡Bienvenido al wiki de Huella-Carb-ON!
 Aquí se podrán observar todos los códigos empleados para solucionar la problemática establecida por **T-Systems.**
 
-### Problemática.
+## Problemática.
 Se debe crear una solución que permita medir la huella de carbono de los dispositivos electrónicos que usamos de manera regular
 en nuestro día a día.
 Esperamos contar con un parámetro máximo por día que nos sirva de medida para compararlo con los consumos que mediremos, es deseable que la solución pudiera enviar la información más relevante por los medios digitales más comúnmente usados.
 Para transformar los datos en información y la información en conocimiento, sería importante tener reportes que nos ayuden a tomar decisiones y conocer tendencias.
 
-### Herramientas utililizadas.
+## Herramientas utililizadas.
 
 Las herramientas físicas y digitales empleadas para dar nuestro enfoque de solución ante la problemática fueron: Arduino, python, MIT app Inventor y QT designer para el apartado digital / virtual, y protoboard, leds y resitencias para la simulación física de nuestro sistema / app.
 
 
-### Explicación de la solución.
+## Explicación de la solución.
 
 Después de analizar la problemática el equipo llegó a la conclusión de que la única manera de calcular la huella de carbono de manera real fue teniendo un sensor para calcular la corriente en cada electrónico ya sea de una casa, de una empresa, un parque, cualquier lugar. En donde todas estas corrientes serán mandadas a un microcontrolador y el microcontrolador hará los calculos necesarios para obtener el consumo eléctrico de todos los electrónicos a una base de datos. Lo que se quieren en la base de datos son varias tablas, en la primera se tendra toda la información del administrador, en este caso de T-systems, en otra tabla se tendrá la información de la casa, empresa etcétera, y en otra se tendrán los datos de todos los electrónicos, de esta manera se conectaran de una manera específicia para que las personas puedan ver la huella de carbono de su respectiva casa o empresa solamente. Pero el administrador tendrá acceso a las huellas de carbono de todos los usuarios para que tenga el promedio y el reporte de como es la tendencia de las huellas de carbono en diferentes partes. Ahora, para que los usuarios puedan ver toda la información, tendrán que usar una aplicación ya sea en el celular, en laptop, página web, etcétera, este entorno tendrá que estar conectado a la base de datos.
 
@@ -21,7 +21,7 @@ Diagrama Entirad-Relacion de la base de datos:
 ![Diagrama ER de base de datos](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/9e747087-c17f-46d3-b756-be1733b34a7b)
 
 
-### Prototipo de la solución.
+## Prototipo de la solución.
 
 Con el tiempo tan limitado, el equipo optó por utilizar herramientas muy sencillas, pero con estas es más fácil entender la propuesta de la solución.
 
@@ -37,6 +37,6 @@ Lo que fue utilizado para la app en celular android fue
 
 
 
-### Conclusión.
+## Conclusión.
 
 Algo que le gustaría recalcar al equipo, es que esto se hizo de manera muy apresurada debido al tiempo otorgado para poder resolver, por lo tanto hay que tener en cuenta que se pueden optimizar los códigos, pero el equipo espera que sea de ayuda para obtener una idea que pueda ayudar a la humanidad.
