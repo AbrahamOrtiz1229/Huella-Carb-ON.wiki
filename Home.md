@@ -18,6 +18,9 @@ Después de analizar la problemática, el equipo llegó a la conclusión de que 
 Lo que se requiere en la base de datos (para la información de usuario y sus lecturas) son varias tablas, en la primera se tendrá toda la información del administrador, en este caso de T-systems, en otra tabla se tendrá la información de la casa, empresa, etcétera, y en otra se tendrán los datos de todos los electrónicos, de esta manera se conectaran de una manera específica para que las personas puedan ver la huella de carbono de su respectiva casa o empresa solamente. Pero el administrador tendrá acceso a las huellas de carbono de todos los usuarios para que tenga el promedio y el reporte de como es la tendencia de las huellas de carbono en diferentes partes. Ahora, para que los usuarios puedan ver toda la información, tendrán que usar una aplicación, ya sea en el celular, en laptop, página web, etcétera, este entorno tendrá que estar conectado a la base de datos donde se subirá ese tipo de información particular.
 
 <img width="887" alt="image" src="https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/105245957/89d098de-d2c5-42eb-8786-3b5174c3fc34">
+_Imagen. Esquema de los elementos que convergen en la solución_
+
+
 
 Diagrama Entidad-Relación de la base de datos:
 
