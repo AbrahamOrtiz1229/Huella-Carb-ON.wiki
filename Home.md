@@ -19,7 +19,7 @@ Lo que se requiere en la base de datos (para la información de usuario y sus le
 
 <img width="887" alt="image" src="https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/105245957/89d098de-d2c5-42eb-8786-3b5174c3fc34">
 
-Diagrama Entirad-Relacion de la base de datos:
+Diagrama Entidad-Relación de la base de datos:
 
 ![Diagrama ER de base de datos](https://github.com/AbrahamOrtiz1229/Huella-Carb-ON/assets/127231224/1e4d7319-b173-46cc-bfea-b1d2ed8a2b33)
 
