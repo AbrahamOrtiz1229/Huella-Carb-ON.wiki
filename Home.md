@@ -9,7 +9,7 @@ Para transformar los datos en información y la información en conocimiento, se
 
 ### Herramientas utililizadas.
 
-Las herramientas utilizadas fueron Arduino, python, MIT app Inventor, QT designer, protoboard, leds y resitencias.
+Las herramientas físicas y digitales empleadas para dar nuestro enfoque de solución ante la problemática fueron: Arduino, python, MIT app Inventor y QT designer para el apartado digital / virtual, y protoboard, leds y resitencias para la simulación física de nuestro sistema / app.
 
 
 ### Explicación de la solución.
